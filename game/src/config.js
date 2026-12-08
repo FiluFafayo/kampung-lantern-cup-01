@@ -14,8 +14,8 @@ export const FORMATION = [ // [x fraction of half, y fraction] for GK, DF, MF, M
   [0.04,0.50],[0.30,0.28],[0.46,0.62],[0.58,0.34],[0.74,0.55],
 ];
 export const PHYS = {
-  playerSpeed: 235, sprintSpeed: 335, aiSpeed: 218, ballFriction: 0.55,
-  passSpeed: 520, shotSpeed: 760, tackleRange: 34, controlRange: 30,
+  playerSpeed: 242, sprintSpeed: 342, aiSpeed: 218, ballFriction: 0.55,
+  passSpeed: 535, shotSpeed: 775, tackleRange: 34, controlRange: 31,
 };
 export const COL = {
   skyTop:'#241b3a', skyMid:'#5b2a4a', skyLow:'#c96f4a', roof:'#2b2135',
